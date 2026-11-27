@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viral Finds Boutique - Curated Viral Finds · Updated Daily</title>
+<meta name="description" content="Curated viral AliExpress finds, updated daily: smart gadgets, kitchen &amp; home organization and gifts under $25.">
+<link rel="canonical" href="https://bestlatestfinds.netlify.app/">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>:root{--bg:#FAF8F5;--ink:#1F1B16;--mute:#7A7268;--coral:#FF4747;--gold:#D97706;--line:#EFE7DC;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.serif{font-family:"Playfair Display",Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 18px}
+.topbar{background:var(--coral);color:#fff;text-align:center;font-size:12px;font-weight:700;letter-spacing:.06em;padding:9px 12px}
+.pill{display:inline-block;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:600;cursor:pointer;transition:.15s}
+.pill:hover{border-color:var(--coral)}.pill.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn{display:block;text-align:center;background:linear-gradient(135deg,var(--coral),#ff6a3d);color:#fff;font-weight:800;font-size:13px;letter-spacing:.04em;padding:13px 14px;border-radius:12px;box-shadow:0 6px 16px rgba(255,71,71,.28);transition:.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(255,71,71,.36)}
+.foot{border-top:1px solid var(--line);margin-top:56px;padding:30px 0 46px;color:var(--mute);font-size:12.5px;text-align:center}
+.foot p{max-width:760px;margin:0 auto 8px}
+.tgbanner{background:linear-gradient(135deg,#fff5e8,#ffe9e3);border:1px solid var(--line);border-radius:20px;padding:26px;text-align:center;margin:44px 0 0}
+.tgbanner h3{font-size:24px;margin-bottom:6px}.tgbanner p{color:var(--mute);margin-bottom:14px}
+.tgbanner a{display:inline-block;background:var(--ink);color:#fff;padding:12px 26px;border-radius:999px;font-weight:700}
+.hide{display:none!important}.hero{text-align:center;padding:52px 0 18px}
+.brand{font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:800}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin:12px 0}
+.sub{color:var(--mute);font-size:17px}
+.count{display:inline-block;margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-size:13px;font-weight:700}.count b{color:var(--coral)}
+.tools{display:flex;flex-direction:column;gap:14px;align-items:center;margin:26px 0 24px}
+#q{width:100%;max-width:520px;padding:15px 20px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:16px;outline:none}#q:focus{border-color:var(--coral);box-shadow:0 0 0 4px rgba(255,71,71,.12)}
+.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}@media(min-width:620px){.grid{grid-template-columns:repeat(2,1fr)}}@media(min-width:960px){.grid{grid-template-columns:repeat(3,1fr)}}
+.cc{background:#fff;border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:.2s;box-shadow:0 2px 10px rgba(60,40,20,.04)}.cc:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(60,40,20,.12)}
+.cc .im{position:relative;aspect-ratio:4/3;background:#f3eee8}.cc .im img{width:100%;height:100%;object-fit:cover}
+.new{position:absolute;top:12px;left:12px;background:var(--coral);color:#fff;font-size:12px;font-weight:800;padding:5px 12px;border-radius:999px}
+.cc .bd{padding:16px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}.cc h2{font-size:21px;line-height:1.2}.cc .mt{font-size:13px;color:var(--mute)}.cc .btn{margin-top:auto}
+.empty{padding:50px;text-align:center;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="topbar">⚡ VIRAL FINDS &amp; FLASH DEALS ON ALIEXPRESS • FAST US SHIPPING</div>
+<div class="wrap">
+ <section class="hero">
+  <div class="brand">Viral Finds Boutique</div>
+  <h1 class="serif">Curated Viral Finds · Updated Daily</h1>
+  <p class="sub">Top-rated AliExpress finds, hand-sorted by what's actually selling.</p>
+  <span class="count"><b id="cnt">1</b> Live Collections</span>
+ </section>
+ <div class="tools">
+  <input id="q" type="search" placeholder="Search finds: desk, kitchen, gift…" autocomplete="off" aria-label="Search collections">
+  <div class="pills" id="p">
+   <button class="pill on" data-c="all">All Finds</button>
+   <button class="pill" data-c="kitchen">Kitchen &amp; Home</button>
+   <button class="pill" data-c="gadgets">Smart Gadgets</button>
+   <button class="pill" data-c="under25">Viral Under $25</button>
+  </div>
+ </div>
+ <div class="grid" id="g">
+  <article class="cc" data-t="portable espresso maker portable espresso maker" data-c="kitchen gadgets under25">
+   <a class="im" href="/portable-espresso-maker.html"><img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb8248c8d0d3d4b4985a6ba0df594d72bj.jpg" alt="Portable Espresso Maker" loading="lazy" referrerpolicy="no-referrer"><span class="new">NEW 🔥</span></a>
+   <div class="bd">
+    <h2 class="serif">Portable Espresso Maker</h2>
+    <div class="mt">24 finds · Nov 27, 2026</div>
+    <a class="btn" href="/portable-espresso-maker.html">Explore Viral Deals →</a>
+   </div>
+  </article>
+ </div>
+ <div class="empty hide" id="none">No collections match your search.</div>
+</div>
+<footer class="foot"><div class="wrap"><p><strong>Affiliate Disclosure:</strong> This site contains affiliate links. If you click a link and make a purchase, we may earn a commission at no additional cost to you. We are not affiliated with or endorsed by AliExpress; product details, prices and availability are shown as found at the time of publishing and may change.</p><p>As an affiliate we only recommend products we believe are useful. Always check the current price and reviews on the merchant site before buying.</p><p>© 2026 Viral Finds Boutique</p></div></footer>
+<script>
+(function(){
+ var q=document.getElementById('q'),cards=[].slice.call(document.querySelectorAll('#g .cc')),none=document.getElementById('none'),cat='all';
+ function run(){var t=q.value.trim().toLowerCase(),n=0;
+  cards.forEach(function(c){var ok=(cat==='all'||(' '+c.dataset.c+' ').indexOf(' '+cat+' ')>-1)&&(!t||c.dataset.t.indexOf(t)>-1);c.classList.toggle('hide',!ok);if(ok)n++});
+  none.classList.toggle('hide',n>0||!cards.length);if(cards.length)none.textContent='No collections match your search.'}
+ q.addEventListener('input',run);
+ document.getElementById('p').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cat=b.dataset.c;[].forEach.call(this.children,function(x){x.classList.toggle('on',x===b)});run()});
+})();
+</script>
+</body>
+</html>
+		
